@@ -1,0 +1,4 @@
+-r requirements-demo.txt
+# Loaded only when a PDF is indexed or a question is searched in normal mode.
+# PyTorch and the model download require extra disk space on first setup.
+sentence-transformers>=5.1,<6

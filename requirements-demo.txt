@@ -1,0 +1,8 @@
+# Lightweight app dependencies; no LLM or embedding-model downloads.
+# These versions were used for the automated checks in the build environment.
+fastapi==0.141.1
+uvicorn==0.52.1
+numpy==2.3.5
+httpx==0.28.1
+pypdf==6.21.4
+python-multipart==0.0.32

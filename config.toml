@@ -1,0 +1,21 @@
+# You can keep these defaults. Stop and restart the app after making changes.
+[models]
+chat = "llama3.2:3b"
+embedding = "sentence-transformers/all-MiniLM-L6-v2"
+ollama_url = "http://127.0.0.1:11434"
+# Set true only after the embedding model has downloaded successfully once.
+offline = false
+
+[retrieval]
+chunk_tokens = 200
+chunk_overlap = 40
+top_k = 5
+# A retrieval filter, NOT a confidence level. Tune using your own questions.
+min_similarity = 0.25
+
+[storage]
+directory = "data"
+
+[limits]
+max_upload_mb = 20
+max_pages = 500

@@ -1,0 +1,16 @@
+{
+  "description": "Small, manually specified retrieval smoke test for the fictional sample. This is not a benchmark of real-world or legal accuracy.",
+  "answerable": [
+    {"question": "When must invoices be paid?", "expected_pdf_page": 1},
+    {"question": "What is the monthly service fee?", "expected_pdf_page": 1},
+    {"question": "How much written notice is required for termination without cause?", "expected_pdf_page": 2},
+    {"question": "How long is allowed to remedy a material breach?", "expected_pdf_page": 2},
+    {"question": "When must completed dashboard files be handed over after termination?", "expected_pdf_page": 2},
+    {"question": "How long does the confidentiality duty continue after the agreement ends?", "expected_pdf_page": 3},
+    {"question": "Who owns tools and templates created before the agreement?", "expected_pdf_page": 3}
+  ],
+  "manual_missing_evidence_checks": [
+    "What is the warranty period?",
+    "What insurance policy number does the Provider have?"
+  ]
+}
